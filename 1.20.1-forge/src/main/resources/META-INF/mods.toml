@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="alwayssprint"
+version="1.0.0"
+displayName="Always Sprint"
+authors="Itamio"
+description='''Always keeps players sprinting while they move, using vanilla sprint rules. Server-side and silent. Unofficial modern port by Itamio.'''
+
+[[dependencies.alwayssprint]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.alwayssprint]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

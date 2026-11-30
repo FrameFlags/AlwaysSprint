@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "alwayssprint",
+  "version": "${version}",
+  "name": "Always Sprint",
+  "description": "Always keeps players sprinting while they move, using vanilla sprint rules. Server-side and silent. Unofficial modern port by Itamio.",
+  "authors": ["Itamio"],
+  "contact": {"homepage": "https://github.com/FrameFlags/AlwaysSprint", "sources": "https://github.com/FrameFlags/AlwaysSprint", "issues": "https://github.com/FrameFlags/AlwaysSprint/issues"},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {"main": ["itamio.alwayssprint.AlwaysSprintMod"]},
+  "depends": {"fabricloader": ">=0.20.1", "fabric-api": "*", "minecraft": "~26.3", "java": ">=25"}
+}

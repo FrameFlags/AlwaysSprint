@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"alwayssprint_test","version":"1.0.0","name":"Always Sprint in-game probe (test only)","description":"CI-only test harness; never published.","authors":["FrameFlags tests"],"license":"MIT","environment":"*","entrypoints":{"main":["itamio.alwayssprint_test.SprintProbeMod"]},"depends":{"fabricloader":"*","minecraft":"*","fabric-api":"*"}}
