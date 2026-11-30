@@ -35,10 +35,10 @@ public final class SprintProbe {
         }
         // Request movement every tick: the runtime detects velocity/position change.
         player.setDeltaMovement(0.5, 0.0, 0.0);
+        player.setPos(player.getX() + 0.25, player.getY(), player.getZ());
 
-        if (tick >= firstCheckTick && !sprintOk) {
+        if (tick >= firstCheckTick) {
             sprintOk = player.isSprinting();
-            System.out.println("[AS_PROBE] step=first sprint=" + sprintOk);
         }
         if (tick >= secondCheckTick) {
             sustainedOk = player.isSprinting();
